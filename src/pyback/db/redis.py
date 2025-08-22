@@ -115,7 +115,3 @@ class RedisDatabase:
 
 
 redis_db: RedisDatabase = RedisDatabase(str(get_redis_settings().redis_dsn))
-"""
-A global instance of the RedisDatabase class, initialized with the Redis connection
-string obtained from the application settings.
-"""

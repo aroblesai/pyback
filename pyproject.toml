@@ -41,6 +41,7 @@ dev = [
     "ruff>=0.9.6",
     "types-redis>=4.6.0.20241004",
     "sqlalchemy[mypy]>=2.0.38",
+    "pre-commit>=3.8.0",
 ]
 
 [tool.black]
